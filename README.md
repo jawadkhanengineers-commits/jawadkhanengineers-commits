@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Jawad 👋
 
-<!--
-**jawadkhanengineers-commits/jawadkhanengineers-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Engineer passionate about technology, software development, and building practical solutions.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Full Stack Development
+- JavaScript / TypeScript
+- React & Next.js
+- Node.js
+- PostgreSQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 📚 Currently Learning
+- Advanced Web Development
+- System Design
+- Cloud Technologies
+
+## 🎯 Goals
+- Build impactful projects
+- Contribute to open source
+- Continuously improve as an engineer
+
+## 📫 Connect With Me
+- GitHub: https://github.com/jawadkhanengineers-commits
+
+---
+*"Engineering ideas into reality."*## Hi there 👋
+: ...
 -->
