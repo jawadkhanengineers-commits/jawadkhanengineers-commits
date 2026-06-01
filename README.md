@@ -23,6 +23,7 @@ Engineer passionate about technology, software development, and building practic
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/jawadkhanengineers-commits
+- linkdin:https://www.linkedin.com/in/jawad-khan-642974353/
 
 ---
 *"Engineering ideas into reality."*## Hi there 👋
